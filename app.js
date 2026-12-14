@@ -270,7 +270,9 @@ function updateArrows() {
 }
 
 function createSpeakerIcon(word, delay = 2000) {
-  const speakerIcon = document.createElement("div");
+  const speakerIcon = document.createElement("button");
+  speakerIcon.type = "button";
+  speakerIcon.setAttribute("aria-label", "시간 다시 듣기");
   speakerIcon.textContent = "🔊";
   speakerIcon.className = "speaker-icon";
   speakerIcon.style.visibility = "hidden";
